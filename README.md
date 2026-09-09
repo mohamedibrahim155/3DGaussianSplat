@@ -1,1 +1,2 @@
-# 3D Gaussian splat with OpenGL
+# 3DGaussisanSplat
+Prototype of 3D gaussianSplat
