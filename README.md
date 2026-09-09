@@ -1,1 +1,1 @@
-# NewRepo
+# 3D Gaussian splat with OpenGL
